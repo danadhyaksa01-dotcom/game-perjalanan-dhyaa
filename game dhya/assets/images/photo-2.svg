@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Foto kenangan pastel kedua">
+  <defs>
+    <linearGradient id="dusk" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffb48b"/>
+      <stop offset=".5" stop-color="#ffd7b5"/>
+      <stop offset="1" stop-color="#fff7e8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#8ed6f7"/>
+      <stop offset="1" stop-color="#6cc6ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#dusk)"/>
+  <circle cx="580" cy="172" r="58" fill="#fff0a8"/>
+  <ellipse cx="404" cy="410" rx="268" ry="118" fill="url(#water)" stroke="#fffdf8" stroke-width="16"/>
+  <path d="M178 398 C260 360 340 454 454 394 C540 348 618 390 698 374" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".55"/>
+  <g>
+    <rect x="190" y="180" width="28" height="228" rx="14" fill="#7a5a53"/>
+    <circle cx="205" cy="168" r="74" fill="#86d37d"/>
+    <circle cx="160" cy="146" r="42" fill="#ffb7d3"/>
+    <circle cx="242" cy="142" r="44" fill="#a6e893"/>
+  </g>
+  <g>
+    <rect x="612" y="208" width="24" height="186" rx="12" fill="#7a5a53"/>
+    <circle cx="624" cy="194" r="62" fill="#ff9fc5"/>
+    <circle cx="586" cy="180" r="34" fill="#fff1f8"/>
+    <circle cx="656" cy="168" r="36" fill="#ffc4dd"/>
+  </g>
+  <g fill="#ff6d9f">
+    <path d="M385 214 C385 194 413 188 424 206 C435 188 463 194 463 214 C463 246 424 266 424 266 C424 266 385 246 385 214Z"/>
+    <path d="M108 330 C108 318 126 314 133 325 C140 314 158 318 158 330 C158 350 133 362 133 362 C133 362 108 350 108 330Z" opacity=".72"/>
+    <path d="M676 324 C676 312 694 308 701 319 C708 308 726 312 726 324 C726 344 701 356 701 356 C701 356 676 344 676 324Z" opacity=".72"/>
+  </g>
+  <text x="400" y="526" text-anchor="middle" font-family="Trebuchet MS, Arial" font-size="42" font-weight="800" fill="#8b5470">tiny lake, big memory</text>
+</svg>

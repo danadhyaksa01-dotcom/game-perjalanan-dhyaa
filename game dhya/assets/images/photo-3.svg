@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Foto kenangan pastel ketiga">
+  <defs>
+    <linearGradient id="night" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#333157"/>
+      <stop offset=".62" stop-color="#686391"/>
+      <stop offset="1" stop-color="#ffe0ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#night)"/>
+  <g fill="#fff4a8">
+    <circle cx="114" cy="108" r="4"/><circle cx="196" cy="72" r="3"/><circle cx="286" cy="136" r="5"/>
+    <circle cx="526" cy="92" r="4"/><circle cx="650" cy="146" r="5"/><circle cx="708" cy="72" r="3"/>
+    <path d="M604 222 L614 244 L638 246 L620 260 L626 282 L604 270 L582 282 L588 260 L570 246 L594 244Z"/>
+  </g>
+  <circle cx="632" cy="118" r="46" fill="#fff0a8"/>
+  <path d="M0 404 C176 314 286 428 412 348 C548 262 648 360 800 286 L800 600 L0 600Z" fill="#736aa0"/>
+  <path d="M0 474 C178 390 318 500 472 432 C598 376 696 424 800 386 L800 600 L0 600Z" fill="#91d680"/>
+  <g transform="translate(360 350)">
+    <ellipse cx="0" cy="98" rx="96" ry="20" fill="#4f6a87" opacity=".36"/>
+    <rect x="-38" y="20" width="32" height="86" rx="15" fill="#ff9fc5"/>
+    <circle cx="-22" cy="4" r="25" fill="#ffe0cf"/>
+    <path d="M-48 -4 C-38 -36 -2 -34 4 -4 C-14 -12 -26 -12 -48 -4Z" fill="#6b4c43"/>
+    <rect x="18" y="18" width="32" height="88" rx="15" fill="#8ed6f7"/>
+    <circle cx="34" cy="2" r="25" fill="#ffe0cf"/>
+    <path d="M10 -8 C22 -38 58 -32 58 0 C40 -12 28 -12 10 -8Z" fill="#5a4f5b"/>
+  </g>
+  <path d="M330 270 C330 250 358 244 370 263 C382 244 410 250 410 270 C410 302 370 322 370 322 C370 322 330 302 330 270Z" fill="#ff8bb7"/>
+  <text x="400" y="536" text-anchor="middle" font-family="Trebuchet MS, Arial" font-size="40" font-weight="800" fill="#fffdf8">see you under tiny stars</text>
+</svg>

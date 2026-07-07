@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffd6e7">
+  <title>The Little World of Dhya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loadingScreen" class="loading-screen" aria-live="polite">
+    <div class="loading-card">
+      <div class="loading-orbit" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <h1>The Little World of Dhyaak</h1>
+      <p>Merapikan bunga, menyalakan lampu, dan membuat kenangan...</p>
+      <div class="loading-bar"><i></i></div>
+    </div>
+  </div>
+
+  <main id="app" class="app is-loading">
+    <section id="opening" class="opening" aria-label="Pembukaan">
+      <div class="opening-cloud cloud-a"></div>
+      <div class="opening-cloud cloud-b"></div>
+      <div class="opening-copy">
+        <p class="hello">Hai Dhya 🤍</p>
+        <h2>Aku punya dunia kecil yang pengen aku tunjukin ke kamu.</h2>
+        <button id="enterWorld" class="primary-btn" type="button">Masuk</button>
+      </div>
+    </section>
+
+    <section id="game" class="game" aria-label="Dunia kecil Dhyaaa">
+      <div id="sky" class="sky"></div>
+      <div id="viewport" class="viewport">
+        <div id="world" class="world" aria-hidden="true">
+          <div class="lake world-object interactable-zone" data-action="lake" data-label="Danau"></div>
+          <div class="river-shine"></div>
+          <div class="path path-main"></div>
+          <div class="path path-cross"></div>
+          <div class="path path-hill"></div>
+
+          <div class="garden-sign interactable-zone" data-action="hidden" data-label="Taman">
+            <i>🌸</i><span>Taman</span>
+          </div>
+          <div class="forest-sign interactable-zone" data-action="forest" data-label="Hutan Kecil">
+            <i>🌳</i><span>Hutan</span>
+          </div>
+
+          <div class="building house interactable-zone" data-action="house" data-label="Rumah">
+            <i class="roof"></i><i class="wall"></i><i class="door"></i><i class="window w1"></i><i class="window w2"></i>
+          </div>
+          <div class="building gallery interactable-zone" data-action="gallery" data-label="Galeri">
+            <i class="roof"></i><i class="wall"></i><i class="door"></i><i class="frame f1"></i><i class="frame f2"></i>
+          </div>
+          <div class="building music-room interactable-zone" data-action="music" data-label="Music Room">
+            <i class="roof"></i><i class="wall"></i><i class="door"></i><i class="note">♪</i>
+          </div>
+          <div class="building mystery-room interactable-zone" data-action="mystery" data-label="Mystery Room">
+            <i class="roof"></i><i class="wall"></i><i class="door"></i><i class="moon">✦</i>
+          </div>
+
+          <div class="playground interactable-zone" data-action="playground" data-label="Playground">
+            <i class="swing-frame"></i><i class="swing-seat"></i><i class="slide"></i><i class="balloon b1"></i><i class="balloon b2"></i>
+          </div>
+
+          <div class="mailbox interactable-zone" data-action="mailbox" data-label="Kotak Surat">
+            <i></i>
+          </div>
+
+          <div class="night-hill interactable-zone" data-action="ending" data-label="Bukit Malam">
+            <i class="star s1">✦</i><i class="star s2">✧</i><i class="star s3">✦</i>
+          </div>
+
+          <button id="secretButton" class="secret-button interactable-zone" type="button" data-action="secret" data-label="Jangan Dipencet">Jangan Dipencet</button>
+
+          <div id="hiddenObjectsLayer" class="hidden-objects"></div>
+          <div id="pickupLayer" class="pickup-layer"></div>
+          <div id="decorLayer" class="decor-layer"></div>
+          <div id="npcLayer" class="npc-layer"></div>
+
+          <div id="player" class="player facing-down">
+            <i class="player-shadow"></i>
+            <i class="player-body"></i>
+            <i class="player-face"></i>
+            <i class="player-hair"></i>
+            <i class="player-feet"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud">
+        <div class="brand-chip">The Little World of Dhya</div>
+        <div class="quest-panel">
+          <strong>Quest</strong>
+          <ul id="questList"></ul>
+        </div>
+        <div id="hint" class="hint">Dekati sesuatu, lalu tekan <b>E</b>.</div>
+      </div>
+
+      <div id="timeBadge" class="time-badge">Pagi</div>
+      <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+      <div id="achievementStack" class="achievement-stack" aria-live="polite"></div>
+
+      <div id="mobileControls" class="mobile-controls" aria-label="Kontrol layar sentuh">
+        <button data-dir="up" aria-label="Naik">▲</button>
+        <button data-dir="left" aria-label="Kiri">◀</button>
+        <button data-dir="down" aria-label="Turun">▼</button>
+        <button data-dir="right" aria-label="Kanan">▶</button>
+        <button data-dir="run" aria-label="Lari">Run</button>
+        <button data-dir="act" aria-label="Interaksi">E</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="dialog" class="dialog" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="dialog-box">
+      <button id="dialogClose" class="icon-btn close-btn" type="button" aria-label="Tutup">×</button>
+      <div id="dialogAvatar" class="dialog-avatar">✦</div>
+      <div>
+        <h3 id="dialogTitle"></h3>
+        <p id="dialogText"></p>
+        <div id="dialogActions" class="dialog-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <button id="modalClose" class="icon-btn close-btn" type="button" aria-label="Tutup">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <canvas id="fxCanvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <audio id="bgm" preload="auto" loop></audio>
+  <audio id="sfx" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
